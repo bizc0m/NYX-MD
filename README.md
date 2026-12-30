@@ -41,3 +41,9 @@ Voir [SPEC.md](SPEC.md), [UPDATES.md](UPDATES.md) et [CLAUDE_INTEGRATION_PROMPT.
 NoteMistress possède déjà deux syntaxes : variables de modèles `{{texte}}`, `{{source}}`, `{{url}}`, `{{titre}}`, `{{date}}`, `{{heure}}`, `{{tags}}`, `{{commentaire}}` ; variables natives `$date`, `$day`, `$time`, `$datetime`, `$month`, `$year` et variables personnelles `$nom`.
 
 Le code existant est dans https://github.com/bizc0m/NoteMistress : src/CaptureTemplate.swift, src/SettingsStore.swift et src/main.swift. Vérifier les versions locales et distantes avant extraction : les dernières corrections peuvent se trouver sur la branche locale codex/restore-capture-settings.
+
+## Guide des composants
+
+Partir d’une expression booléenne du guide API. Comparer sa représentation dans le moteur Go, l’interface C et l’adaptateur Swift avant de l’intégrer dans un éditeur.
+
+[Consulter le guide](docs/guide-interfaces.md)
